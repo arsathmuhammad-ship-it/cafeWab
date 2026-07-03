@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brew Bliss Cafe</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" aria-label="Brew Bliss Cafe home">
+        <span class="brand-mark">☕</span>
+        <span>Brew Bliss Cafe</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <p class="eyebrow">Your neighborhood coffee destination</p>
+        <h1>Welcome to Brew Bliss Cafe</h1>
+        <p class="hero-copy">
+          Fresh roasted coffee, warm hospitality, and a cozy place to relax.
+        </p>
+        <a class="btn btn-primary" href="#menu">Order Now</a>
+      </div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-intro">
+          <p class="section-label">About Us</p>
+          <h2>Welcome to Brew Bliss Cafe</h2>
+          <p class="section-intro">
+            At Brew Bliss Cafe, every visit feels like a warm invitation. We blend freshly brewed coffee,
+            soft ambient lighting, and welcoming service to create a cozy place where customers feel at home.
+          </p>
+          <ul class="about-features">
+            <li><strong>Cozy atmosphere</strong> with every detail designed for comfort and calm.</li>
+            <li><strong>Freshly brewed coffee</strong> made from premium beans and gentle craftsmanship.</li>
+            <li><strong>Memorable experience</strong> with inviting service and a premium café vibe.</li>
+          </ul>
+        </div>
+
+        <div class="about-visual">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=900&q=80" alt="Cozy Brew Bliss Cafe interior" />
+        </div>
+      </div>
+
+      <div class="container mission-grid">
+        <article class="info-card">
+          <span class="card-badge">Mission</span>
+          <h3>Serve every cup with love.</h3>
+          <p>
+            Our mission is to craft high-quality coffee, create a warm and friendly environment, and make
+            every guest feel welcome from the moment they walk through the door.
+          </p>
+        </article>
+        <article class="info-card">
+          <span class="card-badge">Vision</span>
+          <h3>Become the café everyone loves.</h3>
+          <p>
+            We aim to be the beloved local café known for exceptional taste, unmatched comfort, and
+            consistently excellent service in every cup.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <p class="section-label">Menu</p>
+          <h2>Discover our signature coffee blends.</h2>
+          <p class="section-intro">
+            Choose from our curated coffee collection made to brighten your day.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Espresso cup" />
+            <div class="menu-card-content">
+              <div class="menu-card-header">
+                <h3>Espresso</h3>
+                <div class="rating" aria-label="4.5 out of 5 stars">★★★★☆</div>
+              </div>
+              <p class="menu-description">Bold, rich espresso with deep crema and roasted aroma.</p>
+              <div class="price-block">
+                <span class="original-price">Rs.700</span>
+                <span class="offer-price">Rs.500</span>
+              </div>
+              <button class="btn btn-secondary order-btn" data-coffee="Espresso">Order Now</button>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1511920170033-f8396924c348?auto=format&fit=crop&w=800&q=80" alt="Cappuccino cup" />
+            <div class="menu-card-content">
+              <div class="menu-card-header">
+                <h3>Cappuccino</h3>
+                <div class="rating" aria-label="4.7 out of 5 stars">★★★★☆</div>
+              </div>
+              <p class="menu-description">Creamy cappuccino topped with velvety foam and a gentle spice finish.</p>
+              <div class="price-block">
+                <span class="original-price">Rs.950</span>
+                <span class="offer-price">Rs.800</span>
+              </div>
+              <button class="btn btn-secondary order-btn" data-coffee="Cappuccino">Order Now</button>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1517685352821-92cf88aee5a5?auto=format&fit=crop&w=800&q=80" alt="Cafe latte" />
+            <div class="menu-card-content">
+              <div class="menu-card-header">
+                <h3>Cafe Latte</h3>
+                <div class="rating" aria-label="4.8 out of 5 stars">★★★★★</div>
+              </div>
+              <p class="menu-description">Smooth latte with espresso, steamed milk, and a silky finish.</p>
+              <div class="price-block">
+                <span class="original-price">Rs.1100</span>
+                <span class="offer-price">Rs.900</span>
+              </div>
+              <button class="btn btn-secondary order-btn" data-coffee="Cafe Latte">Order Now</button>
+            </div>
+          </article>
+
+          <article class="menu-card">
+            <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" alt="Iced coffee glass" />
+            <div class="menu-card-content">
+              <div class="menu-card-header">
+                <h3>Iced Coffee</h3>
+                <div class="rating" aria-label="4.6 out of 5 stars">★★★★☆</div>
+              </div>
+              <p class="menu-description">Chilled espresso with creamy milk and a refreshing coffee kick.</p>
+              <div class="price-block">
+                <span class="original-price">Rs.850</span>
+                <span class="offer-price">Rs.700</span>
+              </div>
+              <button class="btn btn-secondary order-btn" data-coffee="Iced Coffee">Order Now</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-details">
+          <p class="section-label">Contact</p>
+          <h2>Get in touch with us.</h2>
+          <p>We are here to answer questions, take orders, and welcome you to our cafe.</p>
+
+          <div class="info-list">
+            <div>
+              <h3>Phone</h3>
+              <p>+91 98765 43210</p>
+            </div>
+            <div>
+              <h3>Email</h3>
+              <p>hello@brewblisscafe.com</p>
+            </div>
+            <div>
+              <h3>Hours</h3>
+              <p>Mon - Sun: 7:00 AM - 8:00 PM</p>
+            </div>
+            <div>
+              <h3>Location</h3>
+              <p>12 Coffee Lane, Brewtown, India</p>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell us what you need" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="footer-brand">Brew Bliss Cafe</p>
+        <p>Made with ❤️ by Brew Bliss Cafe</p>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
